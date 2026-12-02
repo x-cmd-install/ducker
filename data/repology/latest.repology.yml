@@ -71,14 +71,3 @@
     - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: ducker
-  binname: ducker
-  visiblename: ducker
-  version: 0.6.5
-  origversion: 0.6.5-2
-  status: newest
-  summary: A terminal app for managing docker containers
-  licenses:
-    - MIT
