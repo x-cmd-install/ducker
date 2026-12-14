@@ -47,12 +47,22 @@ Total: **8,498** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 4 | 0 | 0 | 1 |
-| 360d | 2025-12-18 | 7 | 35 | 7 | 0 | 1 | 35 |
-| last720d | 2024-12-23 | 20 | 115 | 7 | 5 | 7 | 119 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 4 | 0 | 0 | 1 |
+| 360d | 2025-12-19 | 7 | 35 | 7 | 0 | 1 | 35 |
+| last720d | 2024-12-24 | 20 | 114 | 7 | 5 | 7 | 119 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/ducker). **8** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.6.5` | ✅ latest |
+| Homebrew | `0.6.5` | ✅ latest |
+| Nix unstable | `0.6.5` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for ducker lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:24:41Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:36:04Z._
