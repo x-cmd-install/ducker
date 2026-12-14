@@ -60,6 +60,17 @@
     - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: ducker
+  visiblename: ducker
+  version: 0.6.5
+  origversion: null
+  status: newest
+  summary: Terminal app for managing docker containers, inspired by K9s
+  maintainers:
+    - anas.elgarhy.dev@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: ducker
   visiblename: ducker
